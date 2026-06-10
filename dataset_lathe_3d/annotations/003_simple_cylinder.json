@@ -1,0 +1,7 @@
+{
+  "image_id": "003_simple_cylinder.png",
+  "part_type": "simple_cylinder",
+  "diameter_mm": 86.4,
+  "length_mm": 135.38,
+  "stl_file": "003_simple_cylinder.stl"
+}

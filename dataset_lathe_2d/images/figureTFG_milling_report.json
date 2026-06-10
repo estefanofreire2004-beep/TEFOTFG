@@ -1,0 +1,17 @@
+{
+  "image": "figureTFG.png",
+  "dpi": 300,
+  "mm_per_pixel": 0.08466666666666667,
+  "analysis_2d": {
+    "contours_detected": 1,
+    "contour_points": 22
+  },
+  "gcode": {
+    "output_file": "figureTFG_milling.gcode",
+    "safe_z_mm": 10.0,
+    "tool_diameter_mm": 6.0,
+    "cut_depth_mm": 3.0,
+    "pass_depth_mm": 1.0,
+    "feed_rate_mm_per_min": 1200
+  }
+}

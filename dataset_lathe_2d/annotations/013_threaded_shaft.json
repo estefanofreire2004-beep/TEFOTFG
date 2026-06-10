@@ -1,0 +1,16 @@
+{
+  "image_id": "013_threaded_shaft.png",
+  "part_type": "threaded_shaft",
+  "dpi": 300,
+  "mm_per_pixel": 0.08466666666666667,
+  "entities": [
+    {
+      "type": "contour",
+      "shape": "threaded_shaft",
+      "diameter_mm": 50,
+      "length_mm": 120,
+      "thread_length_mm": 40,
+      "pitch_mm": 2.0
+    }
+  ]
+}

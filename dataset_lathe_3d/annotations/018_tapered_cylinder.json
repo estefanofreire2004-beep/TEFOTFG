@@ -1,0 +1,8 @@
+{
+  "image_id": "018_tapered_cylinder.png",
+  "part_type": "tapered_cylinder",
+  "d1_mm": 88.92,
+  "d2_mm": 42.17,
+  "length_mm": 100.74,
+  "stl_file": "018_tapered_cylinder.stl"
+}

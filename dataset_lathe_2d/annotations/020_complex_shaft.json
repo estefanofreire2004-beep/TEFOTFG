@@ -1,0 +1,31 @@
+{
+  "image_id": "020_complex_shaft.png",
+  "part_type": "complex_shaft",
+  "dpi": 300,
+  "mm_per_pixel": 0.08466666666666667,
+  "entities": [
+    {
+      "type": "contour",
+      "shape": "complex_shaft",
+      "sections": [
+        {
+          "type": "cylinder",
+          "d": 60,
+          "l": 30
+        },
+        {
+          "type": "taper",
+          "d1": 60,
+          "d2": 40,
+          "l": 30
+        },
+        {
+          "type": "cylinder",
+          "d": 40,
+          "l": 40
+        }
+      ],
+      "hole_diameter_mm": 15
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "image_id": "006_hollow_cylinder.png",
+  "part_type": "hollow_cylinder",
+  "outer_diameter_mm": 82.16,
+  "inner_diameter_mm": 33.51,
+  "length_mm": 120.58,
+  "stl_file": "006_hollow_cylinder.stl"
+}

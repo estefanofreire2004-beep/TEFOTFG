@@ -1,0 +1,9 @@
+{
+  "image_id": "016_stepped_cylinder.png",
+  "part_type": "stepped_cylinder",
+  "d1_mm": 83.6,
+  "d2_mm": 46.32,
+  "l1_mm": 59.37,
+  "l2_mm": 51.01,
+  "stl_file": "016_stepped_cylinder.stl"
+}

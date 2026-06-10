@@ -1,0 +1,16 @@
+{
+  "image_id": "015_stepped_cylinder.png",
+  "part_type": "stepped_cylinder",
+  "dpi": 300,
+  "mm_per_pixel": 0.08466666666666667,
+  "entities": [
+    {
+      "type": "contour",
+      "shape": "stepped_cylinder",
+      "d1_mm": 80,
+      "d2_mm": 50,
+      "l1_mm": 60,
+      "l2_mm": 60
+    }
+  ]
+}

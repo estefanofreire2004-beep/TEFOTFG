@@ -1,0 +1,15 @@
+{
+  "image_id": "011_tapered_shaft.png",
+  "part_type": "tapered_shaft",
+  "dpi": 300,
+  "mm_per_pixel": 0.08466666666666667,
+  "entities": [
+    {
+      "type": "contour",
+      "shape": "tapered_shaft",
+      "d1_mm": 80,
+      "d2_mm": 30,
+      "length_mm": 100
+    }
+  ]
+}

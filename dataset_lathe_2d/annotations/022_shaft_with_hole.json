@@ -1,0 +1,15 @@
+{
+  "image_id": "022_shaft_with_hole.png",
+  "part_type": "shaft_with_hole",
+  "dpi": 300,
+  "mm_per_pixel": 0.08466666666666667,
+  "entities": [
+    {
+      "type": "contour",
+      "shape": "hollow_shaft",
+      "outer_diameter_mm": 70,
+      "inner_diameter_mm": 30,
+      "length_mm": 110
+    }
+  ]
+}
